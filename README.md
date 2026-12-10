@@ -8,19 +8,25 @@ A full-stack after-school lesson booking application developed for the **CST3144
 ## Coursework Submission Links
 
 ### Frontend GitHub Repository
-https://github.com/Manikiranuni/After-School/tree/main/after-school-frontend
+
+https://github.com/Manikiranuni/after-school-lesson/tree/main/after-school-frontend
 
 ### Live Frontend (GitHub Pages)
-https://manikiranuni.github.io/After-School/
+
+https://manikiranuni.github.io/after-school-lesson/
 
 ### Backend GitHub Repository
-https://github.com/Manikiranuni/After-School/tree/main/after-school-backend
+
+https://github.com/Manikiranuni/after-school-lesson/tree/main/after-school-backend
 
 ### Backend API - Retrieve All Lessons (Render)
-https://m01022021-after-school.onrender.com/lessons
+
+https://m01022021-after-schooll.onrender.com/lessons
 
 ### Complete Project Repository
-https://github.com/Manikiranuni/After-School
+
+https://github.com/Manikiranuni/after-school-lesson
+
 
 
 > The hosted backend may take some time to respond after a period of inactivity. The frontend relies on the Render API and MongoDB Atlas being available.
