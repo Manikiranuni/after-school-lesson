@@ -13,7 +13,7 @@ export default defineConfig(({ command }) => ({
 
   // GitHub Pages deployment
   base: command === "build"
-    ? "/After-School/"
+    ? "/after-school-lesson/"
     : "/",
 
   resolve: {
