@@ -1,4 +1,3 @@
-
 const API_URL = import.meta.env.VITE_API_URL;
 
 export const loginAdmin = async (credentials) => {
@@ -18,7 +17,6 @@ export const loginAdmin = async (credentials) => {
 
   return data.token;
 };
-
 
 export const createAdminLesson = async (formData, token) => {
   if (!token) {
@@ -43,7 +41,6 @@ export const createAdminLesson = async (formData, token) => {
 
   return data;
 };
-
 
 export const updateAdminLesson = async (
   lessonId,
@@ -75,7 +72,6 @@ export const updateAdminLesson = async (
   return data;
 };
 
-
 export const createAdminTeacher = async (teacherData, token) => {
   if (!token) {
     throw new Error("Admin login required");
@@ -100,7 +96,6 @@ export const createAdminTeacher = async (teacherData, token) => {
 
   return data;
 };
-
 
 export const getAdminOrders = async (token) => {
   if (!token) {
