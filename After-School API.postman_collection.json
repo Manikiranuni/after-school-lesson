@@ -38,7 +38,7 @@
         "header": [],
         "body": {
           "mode": "raw",
-          "raw": "{\r\n  \"email\": \"admin@example.com\",\r\n  \"password\": \"YourStrongPassword123!\"\r\n}",
+          "raw": "{\r\n  \"email\": \"{{adminEmail}}",\r\n  \"password\": \"{{adminPassword}}"\r\n}",
           "options": {
             "raw": {
               "language": "json"
@@ -147,7 +147,7 @@
         "header": [],
         "body": {
           "mode": "raw",
-          "raw": "{\r\n  \"name\": \"shibam\",\r\n  \"phone\": \"9876543210\",\r\n  \"items\": [\r\n    {\r\n      \"lessonId\": \"6afdd40cdb4c794fe5d26977\",\r\n      \"quantity\": 1\r\n    }\r\n  ]\r\n}\r\n",
+          "raw": "{\r\n  \"name\": \"Demo Student\",\r\n  \"phone\": \"9876543210\",\r\n  \"items\": [\r\n    {\r\n      \"lessonId\": \"6afdd40cdb4c794fe5d26977\",\r\n      \"quantity\": 1\r\n    }\r\n  ]\r\n}\r\n",
           "options": {
             "raw": {
               "language": "json"
