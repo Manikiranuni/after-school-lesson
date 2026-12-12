@@ -5,7 +5,6 @@ const path = require("path");
 
 const app = express();
 
-
 app.use((req, res, next) => {
   console.log(`[${new Date().toISOString()}] ${req.method} ${req.originalUrl}`);
   next();
@@ -21,6 +20,7 @@ app.use(express.urlencoded({ extended: true, limit: "100mb" }));
 app.use(express.static(path.join(__dirname, "public")));
 
 app.use("/images", (req, res) => res.status(404).json({ message: "Image not found" }));
+
 app.use(cookieParser());
 
 const lessonRoutes = require("./routes/lessonRoutes.js");
@@ -30,6 +30,7 @@ const searchRoutes = require("./routes/searchRoutes.js");
 const enrolmentRoutes = require("./routes/enrolmentRoutes.js");
 const adminRoutes = require("./routes/adminRoutes.js");
 
+
 app.use("/lessons", lessonRoutes);
 app.use("/orders", orderRoutes);
 app.use("/teachers", teacherRoutes);
@@ -38,5 +39,6 @@ app.use("/enrolment", enrolmentRoutes);
 app.use("/admin", adminRoutes);
 
 app.get("/", (req, res) => res.json({ message: "After School API is running" }));
+
 
 module.exports = app;
