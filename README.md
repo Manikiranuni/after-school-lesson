@@ -191,6 +191,29 @@ npm run preview
 | GET | `/orders` | Retrieve orders; **access control must be reviewed before real use** |
 | POST | `/admin/login` | Authenticate an administrator |
 
+
+## Postman API Collection
+
+The Postman collection containing 10 API requests is included
+in the coursework submission.
+
+File: `After-School API.postman_collection.json`
+
+The collection includes API requests for lesson retrieval,
+searching, booking, enrolment, teacher management and
+admin authentication.
+
+To test the API requests:
+
+1. Open Postman.
+2. Click Import.
+3. Select the included Postman collection JSON file.
+4. Start the local backend server on port 3000.
+
+For deployed API testing, replace localhost:3000 with:
+https://m01022021-after-schooll.onrender.com
+
+
 ## Deployment
 
 **Frontend:** GitHub Actions builds the Vue app from `after-school-frontend/` and publishes the generated `dist/` files to GitHub Pages. The Vite production base path is `/After-School/`.
